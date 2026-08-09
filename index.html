@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guardería Pequeños Gigantes - Borrador</title>
+  <link rel="stylesheet" href="estilo.css">
+  <!-- Fuentes bonitas y redonditas de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN FIJA (Siempre visible) -->
+  <nav class="navbar">
+    <div class="logo">
+      <span>🎈</span> Guardería Pequeños Gigantes
+    </div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#cuidadora">Sobre Mí</a></li>
+      <li><a href="#programas">Programas</a></li>
+      <li><a href="#galeria">Instalaciones</a></li>
+      <li><a href="#contacto" class="btn-nav">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- SECCIÓN HERO / INICIO -->
+  <section id="inicio" class="hero">
+    <div class="hero-text">
+      <span class="tagline">✨ El segundo hogar para tu peque</span>
+      <h1>Un lugar seguro, alegre y lleno de amor</h1>
+      <p>Acompañamos el crecimiento de tus hijos con educación temprana, juegos estimulantes y el cuidado dedicado que merecen.</p>
+      <div class="hero-buttons">
+        <a href="#contacto" class="btn-primary">Agendar una Visita 📅</a>
+        <!-- ENLACE DIRECTO A WHATSAPP (Cambia el número 18090000000 por el de tu hermana) -->
+        <a href="https://wa.me/18090000000?text=Hola,%20quisiera%20información%20sobre%20la%20guardería" target="_blank" class="btn-whatsapp">
+          WhatsApp 💬
+        </a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <!-- 📸 AQUÍ VA LA FOTO PRINCIPAL (Niños jugando o ambiente feliz) -->
+      <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=80" alt="Foto principal de niños jugando felizmente">
+    </div>
+  </section>
+
+  <!-- SECCIÓN CONOCE A LA CUIDADORA / FUNDADORA (TU HERMANA) -->
+  <section id="cuidadora" class="directora-section">
+    <div class="directora-card">
+      <div class="directora-img-container">
+        <!-- 📸 AQUÍ VA LA FOTO DE TU HERMANA -->
+        <img src="fundadora.jpeg" alt="Foto de la Cuidadora Principal">
+        <span class="badge">Fundadora y Cuidadora Principal</span>
+      </div>
+      <div class="directora-info">
+        <h2>Un mensaje especial para los padres 💖</h2>
+        <p class="directora-nombre"><strong>Estefany Peña Vargas</strong></p>
+        <p class="directora-mensaje">
+          "Bienvenidos a nuestro espacio. Como apasionada del cuidado y desarrollo infantil, mi meta es brindarles a tus hijos un ambiente seguro, familiar y dedicado, donde se sientan amados, protegidos y motivados a aprender jugando cada día."
+        </p>
+        <ul class="directora-puntos">
+          <li>🎓 Capacitada en Cuidado Infantil y Primeros Auxilios</li>
+          <li>🛡️ Cuidado personalizado y grupos reducidos</li>
+          <li>🌱 Ambiente 100% supervisado, limpio y seguro</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PROGRAMAS / MENÚ DESPLEGABLE (ACCORDION) -->
+  <section id="programas" class="programas-section">
+    <h2>Nuestros Programas y Horarios 📚</h2>
+    <p class="subtitulo">Haz clic en cada opción para ver más detalles:</p>
+
+    <div class="accordion">
+      <div class="accordion-item">
+        <button class="accordion-header">
+          👶 Lactantes (3 meses a 12 meses) <span>+</span>
+        </button>
+        <div class="accordion-content">
+          <p>Cuidado especializado con estimulación temprana, siestas monitoreadas y seguimiento estricto de su rutina.</p>
+          <p><strong>Horario:</strong> 7:30 AM - 5:30 PM</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          🧸 Maternal (1 a 2 años) <span>+</span>
+        </button>
+        <div class="accordion-content">
+          <p>Desarrollo del lenguaje, motricidad fina y gruesa mediante juegos sensoriales, cuentos y música.</p>
+          <p><strong>Horario:</strong> 7:30 AM - 5:30 PM</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          🎨 Pre-maternal y Parvulario (2 a 4 años) <span>+</span>
+        </button>
+        <div class="accordion-content">
+          <p>Socialización, actividades artísticas, hábitos de autonomía y preparación para la etapa escolar.</p>
+          <p><strong>Horario:</strong> 7:30 AM - 5:30 PM</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA DE LAS INSTALACIONES -->
+  <section id="galeria" class="galeria-section">
+    <h2>Conoce nuestras Instalaciones 🏫</h2>
+    <div class="galeria-grid">
+      <div class="galeria-item">
+        <!-- 📸 FOTO 1: AULA DE JUEGOS -->
+        <img src="Áre guarderia.jpeg" alt="Aula de juegos">
+        <p>Área de Juegos Educativos</p>
+      </div>
+      <div class="galeria-item">
+        <!-- 📸 FOTO 2: ÁREA DE SIESTA / DESCANSO -->
+        <img src="descanso.jpeg" alt="Zona de descanso">
+        <p>Zona de Descanso Tranquila</p>
+      </div>
+      <div class="galeria-item">
+        <!-- 📸 FOTO 3: PATIO O ÁREA RECREATIVA -->
+        <img src="patio recreativo.jpeg" alt="Patio o parque exterior">
+        <p>Patio Recreativo Seguro</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS DE PADRES CON OPCIÓN A AGREGAR NUEVO -->
+  <section class="testimonios-section">
+    <h2>Lo que dicen las familias ❤️</h2>
+    <p class="subtitulo">Conoce la experiencia de otros padres o déjanos tu opinión:</p>
+
+    <!-- Contenedor donde se muestran los comentarios -->
+    <div id="testimonios-grid" class="testimonios-grid">
+      <div class="testimonio-card">
+        <p>"El amor y la paciencia con la que tratan a mi niña no tiene precio. Desde el primer día se adaptó de maravilla."</p>
+        <strong>- María Rodríguez (Mamá de Sofía)</strong>
+      </div>
+      <div class="testimonio-card">
+        <p>"La mejor decisión para nuestro hijo. Trabajo tranquilo sabiendo que está en las mejores manos."</p>
+        <strong>- Carlos Gómez (Papá de Mateo)</strong>
+      </div>
+    </div>
+
+    <!-- FORMULARIO PARA DEJAR UN NUEVO COMENTARIO -->
+    <div class="nuevo-testimonio-box">
+      <h3>¿Eres parte de nuestra familia? ¡Déjanos tu comentario! ✍️</h3>
+      <form id="form-nuevo-testimonio">
+        <input type="text" id="nombre-padre" placeholder="Tu Nombre y parentesco (ej. Ana, Mamá de Lucas)" required>
+        <textarea id="texto-comentario" rows="3" placeholder="Escribe aquí tu opinión o experiencia con la guardería..." required></textarea>
+        <button type="submit" class="btn-publicar">Publicar Comentario</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACTO Y UBICACIÓN -->
+  <section id="contacto" class="contacto-section">
+    <h2>Contáctanos o Agenda una Visita 📍</h2>
+    <div class="contacto-container">
+      
+      <!-- INFORMACIÓN DE CONTACTO -->
+      <div class="info-box">
+        <h3>Información Directa</h3>
+        <p>📍 <strong>Dirección:</strong> Calle Principal #123, Villa Mella, Santo Domingo</p>
+        <p>📞 <strong>Teléfono:</strong> (809) 555-0199</p>
+        <p>📱 <strong>WhatsApp:</strong> (809) 555-0199</p>
+        <p>✉️ <strong>Correo:</strong> info@guarderiaejemplo.com</p>
+        <p>⏰ <strong>Horario:</strong> Lunes a Viernes de 7:00 AM a 6:00 PM</p>
+      </div>
+
+      <!-- FORMULARIO DE CONTACTO -->
+      <form id="formulario-contacto" class="form-box">
+        <h3>Escríbenos un mensaje</h3>
+        <input type="text" placeholder="Tu Nombre Completo" required>
+        <input type="tel" placeholder="Tu Número de Teléfono" required>
+        <input type="email" placeholder="Tu Correo Electrónico" required>
+        <textarea rows="4" placeholder="¿En qué programa estás interesado/a?" required></textarea>
+        <button type="submit" class="btn-submit">Enviar Mensaje directo al Correo</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>Creado con ❤️ para el emprendimiento de mi hermana © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
